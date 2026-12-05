@@ -8,8 +8,8 @@ timestamp: 2026-10-03T16:52:45Z
 
 [![CI][ci-badge]][ci] [![License: Apache 2.0][license-badge]][license]
 
-[ci-badge]: https://github.com/dryvist/openbao-plugin-secrets-proxmox/actions/workflows/ci.yml/badge.svg
-[ci]: https://github.com/dryvist/openbao-plugin-secrets-proxmox/actions/workflows/ci.yml
+[ci-badge]: https://github.com/dryvist/openbao-plugin-secrets-proxmox/actions/workflows/ci-gate.yml/badge.svg
+[ci]: https://github.com/dryvist/openbao-plugin-secrets-proxmox/actions/workflows/ci-gate.yml
 [license-badge]: https://img.shields.io/badge/license-Apache%202.0-blue.svg
 [license]: LICENSE
 
