@@ -8,8 +8,8 @@ timestamp: 2026-10-03T16:52:45Z
 
 [![CI][ci-badge]][ci] [![License: Apache 2.0][license-badge]][license]
 
-[ci-badge]: https://github.com/dryvist/openbao-plugin-secrets-proxmox/actions/workflows/ci.yml/badge.svg
-[ci]: https://github.com/dryvist/openbao-plugin-secrets-proxmox/actions/workflows/ci.yml
+[ci-badge]: https://github.com/dryvist/openbao-plugin-secrets-proxmox/actions/workflows/ci-gate.yml/badge.svg
+[ci]: https://github.com/dryvist/openbao-plugin-secrets-proxmox/actions/workflows/ci-gate.yml
 [license-badge]: https://img.shields.io/badge/license-Apache%202.0-blue.svg
 [license]: LICENSE
 
@@ -28,25 +28,8 @@ the implementation exception. This is not a production release.
 
 ## Build and test
 
-Enter the repository's development shell, then use the standard Go commands:
-
-```sh
-nix develop
-go build ./cmd/openbao-plugin-secrets-proxmox
-go test -race ./...
-BAO_TEST_BINARY=bao go test -race -run TestOpenBaoMounts -v .
-```
-
-The dependency baseline is Go 1.27, OpenBao SDK/API v2.7.1, and
-`github.com/luthermonson/go-proxmox` v0.8.2. The tests cover privilege
-separation, ACLs, renewal limits, cleanup retries, provisioning recovery,
-management-token replacement, scheduled static rotation, and
-management-secret omission. The opt-in OpenBao test builds and registers
-the plugin in an isolated, loopback-only development server. It exercises
-issuance, renewal, revocation, automatic expiry, parent-token revocation, and
-static credential reads and replacement, and two independent mounts against
-TLS fixtures. These checks do not establish
-live Proxmox behavior.
+See [Build and test](docs/build-and-test.md) for the development shell, the
+commands, and what the local test suites cover.
 
 ## Installation
 
