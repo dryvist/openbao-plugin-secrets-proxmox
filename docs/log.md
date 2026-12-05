@@ -1,5 +1,9 @@
 # Documentation change log
 
+## 2026-12-05
+
+* **Update**: Moved the build and test section from the README into its own page.
+
 ## 2026-10-07
 
 * **Update**: Documented plugin version reporting in the installation steps.
