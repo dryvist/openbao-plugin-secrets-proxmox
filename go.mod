@@ -1,6 +1,6 @@
 module github.com/dryvist/openbao-plugin-secrets-proxmox
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/hashicorp/go-hclog v1.6.3
@@ -54,7 +54,7 @@ require (
 	github.com/stretchr/testify v1.12.1 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
