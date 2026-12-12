@@ -3,8 +3,8 @@ package main
 import (
 	"os"
 
-	proxmox "github.com/dryvist/openbao-plugin-secrets-proxmox"
 	hclog "github.com/hashicorp/go-hclog"
+	proxmox "github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-proxmox"
 	"github.com/openbao/openbao/api/v2"
 	"github.com/openbao/openbao/sdk/v2/plugin"
 )

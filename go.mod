@@ -1,4 +1,4 @@
-module github.com/dryvist/openbao-plugin-secrets-proxmox
+module github.com/jpe-openbao-plugin-secrets/openbao-plugin-secrets-proxmox
 
 go 1.27.5
 
