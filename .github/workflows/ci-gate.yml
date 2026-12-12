@@ -59,7 +59,8 @@ jobs:
         run: nix develop -c govulncheck ./...
   gate:
     needs: [go, markdown, nix, integration]
-    if: github.event_name == 'pull_request'
+    # Always runs so a failed or cancelled job fails `gate / Merge Gate` instead of skipping it.
+    if: ${{ github.event_name == 'pull_request' && !cancelled() }}
     permissions:
       contents: read
       pull-requests: read
@@ -68,3 +69,4 @@ jobs:
     with:
       profile: nix
       all_systems: false
+      caller_jobs: ${{ toJSON(needs) }}
